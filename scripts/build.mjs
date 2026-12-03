@@ -58,7 +58,7 @@ if (new Set(slugs).size !== slugs.length) {
 
 const cards = cities.map((city, index) => {
   const safeCity = escapeHtml(city);
-  return `          <a class="city-card" href="/iso-9001-certification-in-${slugs[index]}/"><span>ISO 9001 in ${safeCity}</span><span aria-hidden="true">→</span></a>`;
+  return `          <a class="city-card" href="/iso-9001-certification-in-${slugs[index]}/"><span class="city-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M19 10.2c0 5-7 10.3-7 10.3S5 15.2 5 10.2a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.7"/></svg></span><span class="city-card-copy"><strong>ISO 9001 in ${safeCity}</strong><small>City-wise certification guidance</small></span><span class="city-card-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>`;
 }).join("\n");
 const websiteSchema = jsonForScript({
   "@context": "https://schema.org",
